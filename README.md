@@ -15,8 +15,6 @@
 
 ## 소개
 
-<img src=".github/assets/aionyx-icon.png" alt="AIONYX 아이콘" width="112" align="right">
-
 **AIONYX**는 AION2(아이온2) 플레이를 더 빛나게 해 줄 유틸리티 앱입니다.
 무료로 쓸 수 있고, AION2 공식 앱이 아닌 팬 메이드 앱입니다. 지금은 아이온2 한국 서버를 지원합니다.
 
