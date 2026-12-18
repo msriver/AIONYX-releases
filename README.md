@@ -13,6 +13,14 @@
   <img alt="무료" src="https://img.shields.io/badge/price-free-2EA043?style=flat-square">
 </p>
 
+<p align="center">
+  <a href=".github/assets/screens/meter.png"><img src=".github/assets/screens/meter.png" alt="딜미터 오버레이: 파티원별 DPS와 보스 체력, 전투 시간" height="200"></a>
+  <a href=".github/assets/screens/job-overlay.png"><img src=".github/assets/screens/job-overlay.png" alt="딜사이클 알리미의 직업 오버레이: 살의 중첩과 남은 시간 (테마 세 가지)" height="200"></a>
+  <a href=".github/assets/screens/damage-floater.png"><img src=".github/assets/screens/damage-floater.png" alt="데미지 플로터: 내가 준 피해와 치명타·강타 표시" height="200"></a>
+</p>
+
+<p align="center"><sub>딜미터 오버레이 · 딜사이클 알리미 · 데미지 플로터 (시험 데이터 화면)</sub></p>
+
 ## 소개
 
 **AIONYX**는 AION2(아이온2) 플레이를 더 빛나게 해 줄 유틸리티 앱입니다.
